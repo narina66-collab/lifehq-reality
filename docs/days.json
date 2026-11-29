@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-11-28",
+ "from": "2026-11-29",
  "days": {
-  "d20261128": "Guilt is not a to-do list. Check if it's earned. If not, bin it.",
   "d20261129": "You're not too much. Some people just have very small cups.",
   "d20261130": "Anyone annoyed by your boundaries was doing very nicely out of you not having any.",
   "d20261201": "Quitting the wrong thing isn't failure. It's admin.",
@@ -403,6 +402,7 @@
   "d20271231": "Stop shrinking to make other people comfortable. Stretch.",
   "d20280101": "Done and out the door beats perfect and rotting in your drafts.",
   "d20280102": "Choose your hard: the awkward conversation now, or the resentment later.",
-  "d20280103": "You're allowed to change your mind. You're a grown woman, not a contract."
+  "d20280103": "You're allowed to change your mind. You're a grown woman, not a contract.",
+  "d20280104": "Don't let one bad hour talk you into believing it's a bad life."
  }
 }
