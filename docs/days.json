@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-11-29",
+ "from": "2026-11-30",
  "days": {
-  "d20261129": "You're not too much. Some people just have very small cups.",
   "d20261130": "Anyone annoyed by your boundaries was doing very nicely out of you not having any.",
   "d20261201": "Quitting the wrong thing isn't failure. It's admin.",
   "d20261202": "Your inbox is a list of other people's priorities. Read it like one.",
@@ -403,6 +402,7 @@
   "d20280101": "Done and out the door beats perfect and rotting in your drafts.",
   "d20280102": "Choose your hard: the awkward conversation now, or the resentment later.",
   "d20280103": "You're allowed to change your mind. You're a grown woman, not a contract.",
-  "d20280104": "Don't let one bad hour talk you into believing it's a bad life."
+  "d20280104": "Don't let one bad hour talk you into believing it's a bad life.",
+  "d20280105": "Have the fun. The laundry will still be there. It always bloody is."
  }
 }
