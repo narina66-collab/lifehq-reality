@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-04",
+ "from": "2026-12-05",
  "days": {
-  "d20261204": "Stop waiting to feel ready. Ready is a myth sold by people with nothing to do.",
   "d20261205": "You don't have to fix it today. You just have to stop pretending it isn't there.",
   "d20261206": "Delegating isn't lazy. It's where you stop pretending you're four people.",
   "d20261207": "You've been right far more often than you give yourself credit for. Trust that.",
@@ -403,6 +402,7 @@
   "d20280106": "Other people's urgency is not your emergency.",
   "d20280107": "You don't owe anyone a version of you that's permanently available.",
   "d20280108": "Stop polling people about a decision you've already made. You know the answer.",
-  "d20280109": "Ask for what you want. Hinting is a terrible delivery service."
+  "d20280109": "Ask for what you want. Hinting is a terrible delivery service.",
+  "d20280110": "Stop tolerating shit you'd never accept on behalf of your best friend."
  }
 }
