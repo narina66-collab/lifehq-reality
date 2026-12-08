@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-07",
+ "from": "2026-12-08",
  "days": {
-  "d20261207": "You've been right far more often than you give yourself credit for. Trust that.",
   "d20261208": "Overthinking is just worrying in a nicer outfit.",
   "d20261209": "It's fine to outgrow people, places and plans. Snakes shed their skin and they're doing great.",
   "d20261210": "If you wouldn't let a friend talk to herself like that, shut it down.",
@@ -403,6 +402,7 @@
   "d20280109": "Ask for what you want. Hinting is a terrible delivery service.",
   "d20280110": "Stop tolerating shit you'd never accept on behalf of your best friend.",
   "d20280111": "The plan doesn't care how you feel. Do ten minutes and see who wins.",
-  "d20280112": "You're the main character. Stop doing the extras' jobs for free."
+  "d20280112": "You're the main character. Stop doing the extras' jobs for free.",
+  "d20280113": "Not every fire is yours to put out. Some people just like the warmth."
  }
 }
