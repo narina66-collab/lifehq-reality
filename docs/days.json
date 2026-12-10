@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-09",
+ "from": "2026-12-10",
  "days": {
-  "d20261209": "It's fine to outgrow people, places and plans. Snakes shed their skin and they're doing great.",
   "d20261210": "If you wouldn't let a friend talk to herself like that, shut it down.",
   "d20261211": "Every 'I'll just quickly…' is a lie you're telling your calendar.",
   "d20261212": "You can be lovely and still say 'that doesn't work for me.'",
@@ -403,6 +402,7 @@
   "d20280111": "The plan doesn't care how you feel. Do ten minutes and see who wins.",
   "d20280112": "You're the main character. Stop doing the extras' jobs for free.",
   "d20280113": "Not every fire is yours to put out. Some people just like the warmth.",
-  "d20280114": "Helping is generous. Rescuing grown adults from their own choices is a hobby you can quit."
+  "d20280114": "Helping is generous. Rescuing grown adults from their own choices is a hobby you can quit.",
+  "d20280115": "Money talk, hard talk, awkward talk: it's all just talk. You have a mouth. Use it."
  }
 }
