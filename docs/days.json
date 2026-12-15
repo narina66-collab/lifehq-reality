@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-13",
+ "from": "2026-12-14",
  "days": {
-  "d20261213": "Show up a bit messy. Polished is overrated and takes too damn long.",
   "d20261214": "Lower the bar. Step over it. Celebrate like you cleared it at the Olympics.",
   "d20261215": "The 'right time' is a unicorn. Saddle up a horse and go.",
   "d20261216": "Stop apologising for taking up space. You paid for the seat.",
@@ -403,6 +402,7 @@
   "d20280115": "Money talk, hard talk, awkward talk: it's all just talk. You have a mouth. Use it.",
   "d20280116": "Your calendar is a confession of what you actually value. Read it and adjust.",
   "d20280117": "Your future self is begging you to do the boring thing today.",
-  "d20280118": "Being underestimated is fun. Use it."
+  "d20280118": "Being underestimated is fun. Use it.",
+  "d20280119": "If it's not a hell yes, it's a polite no and an early night."
  }
 }
