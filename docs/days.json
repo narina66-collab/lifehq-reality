@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-17",
+ "from": "2026-12-18",
  "days": {
-  "d20261217": "Say the compliment out loud. Say the boundary out loud. Mumbling helps no one.",
   "d20261218": "Saying yes to everything is just saying no to yourself, slowly.",
   "d20261219": "If it costs you your peace, it's too expensive. Even on sale.",
   "d20261220": "You're not behind. You're on your own bloody timeline.",
@@ -403,6 +402,7 @@
   "d20280119": "If it's not a hell yes, it's a polite no and an early night.",
   "d20280120": "Tidy desk, tidy mind? Nice theory. Do the actual work first.",
   "d20280121": "Nobody is coming to give you permission. Consider this a forged permission slip.",
-  "d20280122": "Perfectionism is procrastination wearing expensive shoes."
+  "d20280122": "Perfectionism is procrastination wearing expensive shoes.",
+  "d20280123": "One brave email can save you three weeks of quiet dread."
  }
 }
