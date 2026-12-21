@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-20",
+ "from": "2026-12-21",
  "days": {
-  "d20261220": "You're not behind. You're on your own bloody timeline.",
   "d20261221": "You don't need another bloody plan. You need to do the thing.",
   "d20261222": "Comparison is a thief, and a liar. Stop letting her in the front door.",
   "d20261223": "Not everything is your responsibility. Stop collecting other people's problems.",
@@ -403,6 +402,7 @@
   "d20280122": "Perfectionism is procrastination wearing expensive shoes.",
   "d20280123": "One brave email can save you three weeks of quiet dread.",
   "d20280124": "You've survived worse than an awkward conversation. Send the bloody email.",
-  "d20280125": "Joy isn't frivolous. It's fuel. Go and get some."
+  "d20280125": "Joy isn't frivolous. It's fuel. Go and get some.",
+  "d20280126": "'No' is a complete sentence. It doesn't need a footnote, an apology and three alternative dates."
  }
 }
