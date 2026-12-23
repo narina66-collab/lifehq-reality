@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-22",
+ "from": "2026-12-23",
  "days": {
-  "d20261222": "Comparison is a thief, and a liar. Stop letting her in the front door.",
   "d20261223": "Not everything is your responsibility. Stop collecting other people's problems.",
   "d20261224": "Let people be disappointed. They'll survive. So will you.",
   "d20261225": "Some things need your attention. Others need you to stop giving a shit.",
@@ -403,6 +402,7 @@
   "d20280124": "You've survived worse than an awkward conversation. Send the bloody email.",
   "d20280125": "Joy isn't frivolous. It's fuel. Go and get some.",
   "d20280126": "'No' is a complete sentence. It doesn't need a footnote, an apology and three alternative dates.",
-  "d20280127": "If someone only calls when they need something, that's not a friendship. That's a helpdesk."
+  "d20280127": "If someone only calls when they need something, that's not a friendship. That's a helpdesk.",
+  "d20280128": "Rest isn't a reward for finishing everything. Nothing is ever finished. Sit down."
  }
 }
