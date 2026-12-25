@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-24",
+ "from": "2026-12-25",
  "days": {
-  "d20261224": "Let people be disappointed. They'll survive. So will you.",
   "d20261225": "Some things need your attention. Others need you to stop giving a shit.",
   "d20261226": "You've done harder things before breakfast. This is not the hill.",
   "d20261227": "If they wanted it done their way, they could have done it themselves. Let them.",
@@ -403,6 +402,7 @@
   "d20280126": "'No' is a complete sentence. It doesn't need a footnote, an apology and three alternative dates.",
   "d20280127": "If someone only calls when they need something, that's not a friendship. That's a helpdesk.",
   "d20280128": "Rest isn't a reward for finishing everything. Nothing is ever finished. Sit down.",
-  "d20280129": "You can't edit a blank page. Write the crap first draft."
+  "d20280129": "You can't edit a blank page. Write the crap first draft.",
+  "d20280130": "Being busy is not a personality. Neither is being exhausted."
  }
 }
