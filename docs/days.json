@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-26",
+ "from": "2026-12-27",
  "days": {
-  "d20261226": "You've done harder things before breakfast. This is not the hill.",
   "d20261227": "If they wanted it done their way, they could have done it themselves. Let them.",
   "d20261228": "Stop explaining yourself to people committed to misunderstanding you.",
   "d20261229": "You are not the unpaid project manager of everyone else's life.",
@@ -403,6 +402,7 @@
   "d20280128": "Rest isn't a reward for finishing everything. Nothing is ever finished. Sit down.",
   "d20280129": "You can't edit a blank page. Write the crap first draft.",
   "d20280130": "Being busy is not a personality. Neither is being exhausted.",
-  "d20280131": "Make the call. The dread is always worse than the actual conversation."
+  "d20280131": "Make the call. The dread is always worse than the actual conversation.",
+  "d20280201": "Courage is mostly doing it anyway with a slightly sweaty face."
  }
 }
