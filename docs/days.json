@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2026-12-29",
+ "from": "2026-12-30",
  "days": {
-  "d20261229": "You are not the unpaid project manager of everyone else's life.",
   "d20261230": "Being the reliable one is lovely, right up until it's a full-time unpaid job.",
   "d20261231": "Decisions don't improve by marinating in your head for three weeks. Pick one.",
   "d20270101": "Feelings are information, not instructions.",
@@ -403,6 +402,7 @@
   "d20280131": "Make the call. The dread is always worse than the actual conversation.",
   "d20280201": "Courage is mostly doing it anyway with a slightly sweaty face.",
   "d20280202": "Finish one thing properly today. Then pour yourself something nice.",
-  "d20280203": "Guilt is not a to-do list. Check if it's earned. If not, bin it."
+  "d20280203": "Guilt is not a to-do list. Check if it's earned. If not, bin it.",
+  "d20280204": "You're not too much. Some people just have very small cups."
  }
 }
