@@ -1,8 +1,7 @@
 {
  "timezone": "Australia/Perth",
- "from": "2027-01-01",
+ "from": "2027-01-02",
  "days": {
-  "d20270101": "Feelings are information, not instructions.",
   "d20270102": "Stop rehearsing arguments in the shower. Have the conversation or let it go.",
   "d20270103": "If you keep moving the deadline, it's not a deadline. It's a suggestion.",
   "d20270104": "You can't pour from an empty cup, and doom-scrolling is not a refill.",
@@ -403,6 +402,7 @@
   "d20280203": "Guilt is not a to-do list. Check if it's earned. If not, bin it.",
   "d20280204": "You're not too much. Some people just have very small cups.",
   "d20280205": "Anyone annoyed by your boundaries was doing very nicely out of you not having any.",
-  "d20280206": "Quitting the wrong thing isn't failure. It's admin."
+  "d20280206": "Quitting the wrong thing isn't failure. It's admin.",
+  "d20280207": "Your inbox is a list of other people's priorities. Read it like one."
  }
 }
